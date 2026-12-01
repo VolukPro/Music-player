@@ -34,11 +34,11 @@ volume_seek.addEventListener('input', () => {
 headerPlayBtn.addEventListener('click', () => {
     if (headerAudio.paused) {
         headerAudio.play()
-        playIcon.src = '/media/play2Btn.png'
+        playIcon.src = './media/play2Btn.png'
 
     } else {
         headerAudio.pause()
-        playIcon.src = '/media/playBtn.png'
+        playIcon.src = './media/playBtn.png'
     }
 })
 
@@ -68,7 +68,7 @@ headerNextBtn.addEventListener('click', () => {
     seek.style.background = `linear-gradient(to right, #fff ${seek.value}%, #5b586b ${100}%)`
 
     headerAudio.play()
-    playIcon.src = '/media/play2Btn.png'
+    playIcon.src = './media/play2Btn.png'
 })
 headerBackBtn.addEventListener('click', () => {
     let currentIndex = 0
@@ -96,7 +96,7 @@ headerBackBtn.addEventListener('click', () => {
     seek.style.background = `linear-gradient(to right, #fff ${seek.value}%, #5b586b ${100}%)`
 
     headerAudio.play()
-    playIcon.src = '/media/play2Btn.png'
+    playIcon.src = './media/play2Btn.png'
 })
 
 musicItems.forEach(item => {
@@ -107,6 +107,7 @@ musicItems.forEach(item => {
 
         if (headerAudio.src === selectedAudio.src && !headerAudio.paused) {
             headerAudio.pause()
+            playIcon.src = './media/playBtn.png'
             return
         }
 
@@ -120,7 +121,7 @@ musicItems.forEach(item => {
         seek.style.background = `linear-gradient(to right, #fff ${seek.value}%, #5b586b ${100}%)`
 
         headerAudio.play()
-        playIcon.src = '/media/play2Btn.png'
+        playIcon.src = './media/play2Btn.png'
     })
 })
 
@@ -150,7 +151,7 @@ headerAudio.addEventListener('ended', () => {
     seek.style.background = `linear-gradient(to right, #fff ${seek.value}%, #5b586b ${100}%)`
 
     headerAudio.play()
-    playIcon.src = '/media/play2Btn.png'
+    playIcon.src = './media/play2Btn.png'
 })
 
 headerAudio.addEventListener('timeupdate', () => {
